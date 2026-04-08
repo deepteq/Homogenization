@@ -1,0 +1,10 @@
+function[Ex, Ey, Ez, nuxy, nuyz, nuxz, Gyz, Gxz, Gxy] = properties_extract(S_homog)
+Ex = 1/(S_homog(1,1));
+Ey = 1/(S_homog(2,2));
+Ez = 1/(S_homog(3,3));
+nuxy = -S_homog(2,1)/S_homog(1,1);
+nuyz = -S_homog(3,2)/S_homog(2,2);
+nuxz = -S_homog(3,1)/S_homog(1,1);
+Gyz = 1/(S_homog(4,4));
+Gxz = 1/(S_homog(5,5));
+Gxy = 1/(S_homog(6,6));
